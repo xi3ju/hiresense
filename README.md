@@ -1,12 +1,22 @@
-# HireSense — AI Resume Analyzer
+<div align="center">
 
-**Live website:** https://viju03-tech.github.io/hiresense/
+<img src="assets/banner.png" width="100%" alt="HireSense — AI Resume Analyzer"/>
 
-Upload a resume and get a real, explainable analysis — skill match score, ATS score, salary estimate, and the jobs you can apply for, ranked by match %.
+[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=for-the-badge)](https://viju03-tech.github.io/hiresense/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)
+
+**Upload a resume and get a real, explainable analysis — skill match score, ATS score, salary estimate, and the jobs you can apply for, ranked by match %.**
+
+</div>
+
+---
 
 > The live website (`index.html`) runs entirely in your browser — no server, no uploads. The `backend/` + `frontend/` folders are the full-stack version of the same product (FastAPI + Next.js + PostgreSQL/SQLite).
 
-## Live website
+## 🌐 Live website
 
 Open https://viju03-tech.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
 
@@ -24,7 +34,9 @@ Open https://viju03-tech.github.io/hiresense/ — upload a PDF or DOCX resume (o
 
 **Coverage:** 199 skills across 18 categories, 32 roles — Data Scientist, Machine Learning Engineer, AI Engineer, Data Analyst, Backend / Frontend / Full Stack Developer, DevOps, Cloud, Cybersecurity, UI/UX Designer, Digital Marketing, Content Writer, HR / Recruiter, Accountant, Sales, Customer Support, Business Analyst, Operations, Logistics, Teacher / Trainer, Nurse / Healthcare, Event Manager, and more.
 
-## Full-stack version
+---
+
+## 🛠️ Full-stack version
 
 A full-stack project using **Python + FastAPI + Next.js + PostgreSQL (SQLite fallback)**.
 
@@ -102,7 +114,9 @@ Skill coverage: `matched unique required skills / total unique required skills �
 
 > This is a development project, not a production-ready hiring or ATS system. The score is a keyword-based skill coverage metric, not a probability of getting hired. Review the privacy and security checklist before deploying with real resumes.
 
-## Project structure
+---
+
+## 📁 Project structure
 
 ```text
 HireSense/
@@ -116,12 +130,15 @@ HireSense/
 └── docs/               # ARCHITECTURE.md, ROADMAP.md
 ```
 
-## Author
+---
+
+## 👩‍💻 Author
 
 Built by **Viju B** (viju03-tech) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
 Live demo: https://viju03-tech.github.io/hiresense/
 Made with 💙 by Viju B — try the live demo above!
