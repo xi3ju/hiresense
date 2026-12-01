@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="HireSense — AI Resume Analyzer"/>
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=for-the-badge)](https://viju03-tech.github.io/hiresense/)
+[![Live Website](https://img.shields.io/badge/Live_Website-Try_it_now-2563EB?style=for-the-badge)](https://xi3ju.github.io/hiresense/)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -18,7 +18,7 @@
 
 ## 🌐 Live website
 
-Open https://viju03-tech.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
+Open https://xi3ju.github.io/hiresense/ — upload a PDF or DOCX resume (or paste the text) and see your results. No account needed; history is saved in your browser only.
 
 - **Resume analysis** — skill match score, matched vs. missing skills, skill-by-category breakdown
 - **Jobs you can apply for** — 32 tech + non-tech roles ranked by match %, required skills shown as have vs. missing, best match highlighted. No job description needed.
@@ -134,11 +134,11 @@ HireSense/
 
 ## 👩‍💻 Author
 
-Built by **Viju B** (viju03-tech) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
+Built by **Viju B** (xi3ju) — B.E. CSE, Sathyabama Institute of Science and Technology, Data Science & ML.
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
 
-Live demo: https://viju03-tech.github.io/hiresense/
+Live demo: https://xi3ju.github.io/hiresense/
 Made with 💙 by Viju B — try the live demo above!
