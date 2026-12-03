@@ -13,6 +13,7 @@ bcrypt==4.0.1
 scikit-learn
 pytest
 httpx
+redis  # optional at runtime: caching/idempotency backend when REDIS_URL is set; in-memory fallback otherwise
 # Optional: sentence-transformers for embedding-based semantic similarity.
 # Only used when HIRESENSE_SEMANTIC_MODEL=1; TF-IDF is the default fallback.
 # sentence-transformers
