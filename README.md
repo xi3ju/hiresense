@@ -168,3 +168,13 @@ MIT Ã¢ÂÂ see [LICENSE](LICENSE).
 
 Live demo: https://xi3ju.github.io/hiresense/
 Made with Ã°ÂÂÂ by Viju B Ã¢ÂÂ try the live demo above!
+
+
+## What the ATS score means
+
+The ATS (Applicant Tracking System) score is a 0-100 estimate of how easily a typical applicant-tracking system can read and parse the resume. It is not a hiring decision and not a guarantee of an interview.
+
+- It is calculated from the resume text by 13 checks, including contact information, a summary, experience and education sections, a skills section, measurable results, action verbs, length, and keyword/skill coverage. Each check is shown with a pass/fail result and a fix to apply.
+- A higher score means fewer parsing and formatting problems were found; a lower score means more of the listed fixes are worth applying.
+- Use the fixes listed under the score, then re-run the analysis (or use the resume builder, which re-scores the resume after fixes) to see the score change.
+- The score is based only on the text of the resume uploaded in the browser; it does not compare the resume with a specific employer's ATS.
