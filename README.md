@@ -202,3 +202,11 @@ The ATS (Applicant Tracking System) score is a 0-100 estimate of how easily a ty
 - The results are shown side by side: skill-match score, skills found, ATS score and best-matching role for each resume.
 - Use it to compare two versions of the same resume, for example before and after applying the ATS fixes or adding missing skills, or to compare two different resumes.
 - The comparison shows the two results side by side rather than picking a winner: read the scores together with the skill-gap plan for each resume to decide what to change next.
+
+
+## How experience level is detected
+
+- The experience level (Fresher, Junior, Mid-level or Senior) is detected from the resume text, including any years of experience mentioned. When years are found, they are shown next to the level as "~N yrs".
+- The level is shown as part of the analysis, alongside the skill-match score and ATS score.
+- The same level is used for the salary estimate: the salary range for the best-matching role depends on the detected level, so a resume that shows more experience can get a different range for the same role.
+- If the level looks wrong, check that the resume states experience clearly (for example, dates or a total number of years in a summary or experience section) and re-upload it.
