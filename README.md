@@ -178,3 +178,11 @@ The ATS (Applicant Tracking System) score is a 0-100 estimate of how easily a ty
 - A higher score means fewer parsing and formatting problems were found; a lower score means more of the listed fixes are worth applying.
 - Use the fixes listed under the score, then re-run the analysis (or use the resume builder, which re-scores the resume after fixes) to see the score change.
 - The score is based only on the text of the resume uploaded in the browser; it does not compare the resume with a specific employer's ATS.
+
+
+## How the salary estimate is calculated
+
+- The salary shown for a role is a rough India-market range stored in the app for that role. It is not fetched from a live salary source, and it is not an offer.
+- The range depends on the detected experience level (Fresher, Junior, Mid-level or Senior): the same role can show a different range at a different level.
+- The estimate is shown alongside the best-matching role for the uploaded resume.
+- Treat it as a starting point for research, not a precise figure: check current listings for the role and level before relying on it.
