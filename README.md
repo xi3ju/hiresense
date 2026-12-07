@@ -31,6 +31,11 @@ Open https://xi3ju.github.io/hiresense/ Ã¢ÂÂ upload a PDF or DOCX resume
 - **Resume builder** Ã¢ÂÂ auto-fixes headings, bullets and duplicates, download an improved PDF
 - **Compare** Ã¢ÂÂ score two resumes side by side
 - **Dashboard** Ã¢ÂÂ analysis history, saved/shortlisted jobs, PDF/CSV reports
+## Which version to use
+
+- **For a quick analysis:** use the **live website** (`index.html`) — it runs entirely in your browser, with no server and no uploads.
+- **For login, history and the API:** use the **full-stack version** — the `backend/` + `frontend/` folders (FastAPI + Next.js).
+
 
 **Coverage:** 199 skills across 18 categories, 32 roles Ã¢ÂÂ Data Scientist, Machine Learning Engineer, AI Engineer, Data Analyst, Backend / Frontend / Full Stack Developer, DevOps, Cloud, Cybersecurity, UI/UX Designer, Digital Marketing, Content Writer, HR / Recruiter, Accountant, Sales, Customer Support, Business Analyst, Operations, Logistics, Teacher / Trainer, Nurse / Healthcare, Event Manager, and more.
 
