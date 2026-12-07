@@ -194,3 +194,11 @@ The ATS (Applicant Tracking System) score is a 0-100 estimate of how easily a ty
 - For each missing skill it gives learning steps and free resource links. Work through the list from the top, since the first skills are the ones that matter most for that role.
 - The plan is a guide, not a course: a skill stays on the list until the resume shows it, so re-upload the updated resume to see the plan shrink.
 - If a skill is listed that you already have, add it to the resume in a skills section using the same name the role uses, then re-run the analysis.
+
+
+## How the compare-2-resumes feature works
+
+- Open the Compare view and upload a second resume. Both resumes are analyzed with the same scoring, so the comparison is like-for-like.
+- The results are shown side by side: skill-match score, skills found, ATS score and best-matching role for each resume.
+- Use it to compare two versions of the same resume, for example before and after applying the ATS fixes or adding missing skills, or to compare two different resumes.
+- The comparison shows the two results side by side rather than picking a winner: read the scores together with the skill-gap plan for each resume to decide what to change next.
