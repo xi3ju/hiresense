@@ -186,3 +186,11 @@ The ATS (Applicant Tracking System) score is a 0-100 estimate of how easily a ty
 - The range depends on the detected experience level (Fresher, Junior, Mid-level or Senior): the same role can show a different range at a different level.
 - The estimate is shown alongside the best-matching role for the uploaded resume.
 - Treat it as a starting point for research, not a precise figure: check current listings for the role and level before relying on it.
+
+
+## How to interpret the skill-gap plan
+
+- The skill-gap plan is built for the best-matching role: it lists the skills that role requires but the resume does not show, in priority order.
+- For each missing skill it gives learning steps and free resource links. Work through the list from the top, since the first skills are the ones that matter most for that role.
+- The plan is a guide, not a course: a skill stays on the list until the resume shows it, so re-upload the updated resume to see the plan shrink.
+- If a skill is listed that you already have, add it to the resume in a skills section using the same name the role uses, then re-run the analysis.
