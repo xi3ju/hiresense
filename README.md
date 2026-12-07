@@ -34,6 +34,8 @@ Open https://xi3ju.github.io/hiresense/ — upload a PDF or DOCX resume (or past
 
 **Coverage:** 199 skills across 18 categories, 32 roles — Data Scientist, Machine Learning Engineer, AI Engineer, Data Analyst, Backend / Frontend / Full Stack Developer, DevOps, Cloud, Cybersecurity, UI/UX Designer, Digital Marketing, Content Writer, HR / Recruiter, Accountant, Sales, Customer Support, Business Analyst, Operations, Logistics, Teacher / Trainer, Nurse / Healthcare, Event Manager, and more.
 
+> Note: the live website covers 199 skills; the backend taxonomy in `backend/` covers about 100 core skills with aliases. Both rank the same 32 roles.
+
 ---
 
 ## 🛠️ Full-stack version
