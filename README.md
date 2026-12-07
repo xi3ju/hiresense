@@ -116,6 +116,12 @@ Skill coverage: `matched unique required skills / total unique required skills �
 
 ---
 
+### Tests
+
+`cd backend` then `pytest -q`
+
+16 tests, all passing — API, auth, analysis, history and reports.
+
 ## 📁 Project structure
 
 ```text
